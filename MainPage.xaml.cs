@@ -23,6 +23,7 @@ namespace KosciMaui
             }
 
             SumaKropekLabel.Text = $"Suma: {sumaKropek}";
+//dodanieskryptu
         }
     }
 }
