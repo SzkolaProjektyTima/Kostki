@@ -23,6 +23,18 @@
             <Image x:Name="Kostka5" Source="kosc0.png" WidthRequest="120" HeightRequest="120" />
         </HorizontalStackLayout>
 
+        <Button Grid.Row="2"
+                Text="Rzut"
+                WidthRequest="100"
+                HeightRequest="50"
+                BackgroundColor="#ED275021"
+                Clicked="Rzut" />
+
+        <Label x:Name="SumaKropekLabel"
+               Grid.Row="3"
+               Text="Suma oczek: 0"
+               FontSize="20"
+               HorizontalOptions="Center" />
 
     </Grid>
 
